@@ -1,16 +1,22 @@
-# React + Vite
+# Weather Web App Roadmap.sh
+# React + Vite + Tailwind CSS + Motion Framer
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+In this project you are required to build a weather app that displays the current weather details based on the location entered by the user. We will be leveraging a common weather API to achieve this.
 
-Currently, two official plugins are available:
+You can use the Visual Crossing Weather API to fetch the weather data.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Requirements
+The User should be able to enter a location into an input field
 
-## React Compiler
+The User will be presented with temperature, wind speed, likelihood of rain, and general weather i.e. Sunny, Raining, Cloudy etc.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+The User will be shown the previous and future 24 hour periods.
 
-## Expanding the ESLint configuration
+The weather outlook can be refreshed by the user.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Stretch Goals
+Animation libraries such as framer can used to make the loading of weather more visually appealing
+
+The default weather view is the Users current location.
+
+https://roadmap.sh/projects/weather-app
