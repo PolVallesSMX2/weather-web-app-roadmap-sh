@@ -21,6 +21,7 @@ function App() {
       }
 
       const datos = await respuesta.json()
+      // console.log(datos.days.length)
 
       localStorage.setItem('guardado', city)
 
@@ -90,13 +91,13 @@ function App() {
         <p className='font-bold text-white'>Probabilidad de lluvia: {weatherData.currentConditions.precipprob}</p>
         <p className='font-bold text-white'>Condiciones: {weatherData.currentConditions.conditions}</p>
 
-        <div className='proximas-24-horas flex flex-row overflow-x-auto gap-5 p-10
+        <div className='proximas-24-horas flex flex-row overflow-x-auto gap-5 p-5
             [&::-webkit-scrollbar]:h-2 
             [&::-webkit-scrollbar-track]:bg-white/5 
             [&::-webkit-scrollbar-track]:rounded-full
             [&::-webkit-scrollbar-thumb]:bg-white/20 
             [&::-webkit-scrollbar-thumb]:rounded-full
-            hover:[&::-webkit-scrollbar-thumb]:bg-white/40'>
+            hover:[&::-webkit-scrollbar-thumb]:bg-white/40 max-w-1/2 self-center border border-blue-400 rounded-4xl m-10 border-b-0'>
 
           { weatherData.days[0].hours.map((h) => {
             return (
